@@ -1,3 +1,7 @@
+Disable colors in dune output, for robust matching on error messages.
+
+  $ export CLICOLOR_FORCE=0
+
 Check the locations of error messages when something is wrong in the body
 of a device's connect function:
 
